@@ -1,0 +1,5 @@
+{
+  "name": "AI Mentor Hub",
+  "description": "A dark modern AI mentorship platform with real-time chat, stream discovery, and Google authentication.",
+  "requestFramePermissions": ["notifications"]
+}
